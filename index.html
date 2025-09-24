@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minhas Anotações</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div id="home-screen" class="screen active">
+            <div class="header">
+                <h1>Minhas Anotações</h1>
+                <button class="theme-toggle-btn" id="theme-toggle-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" id="theme-icon">
+                        <path
+                            d="M12 2.25a9.75 9.75 0 1 0 0 19.5 9.75 9.75 0 0 0 0-19.5zM12 4a8 8 0 1 1 0 16 8 8 0 0 1 0-16zM15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0z" />
+                    </svg>
+                </button>
+            </div>
+            <div class="cards-container" id="cards-container">
+            </div>
+        </div>
+
+        <div id="select-type-screen" class="select-type-screen">
+            <div class="type-options">
+                <div class="type-option" id="task-list-option">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path
+                            d="M9 16.2l-3.5-3.5a.98.98 0 0 0-1.4 0 .98.98 0 0 0 0 1.4l4.29 4.29c.39.39 1.02.39 1.41 0L20.3 7.7a.98.98 0 0 0 0-1.4.98.98 0 0 0-1.4 0L9 16.2z" />
+                    </svg>
+                    <h4>Lista de Tarefas</h4>
+                    <p>Organize tarefas com caixas de seleção.</p>
+                </div>
+                <div class="type-option" id="notes-list-option">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path
+                            d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" />
+                    </svg>
+                    <h4>Bloco de Notas</h4>
+                    <p>Faça anotações de forma livre.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="edit-task-screen" class="screen">
+            <div class="edit-header">
+                <button class="back-btn" id="task-back-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z" />
+                    </svg>
+                    Voltar
+                </button>
+                <button class="delete-btn" id="task-delete-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z" />
+                    </svg>
+                </button>
+            </div>
+            <input type="text" id="task-title-input" class="edit-title-input" placeholder="Título da Lista">
+            <ul id="task-list-items" class="task-list"></ul>
+            <input type="text" id="add-task-input" class="add-task-input" placeholder="Adicionar nova tarefa...">
+        </div>
+
+        <div id="edit-notes-screen" class="screen">
+            <div class="edit-header">
+                <button class="back-btn" id="notes-back-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z" />
+                    </svg>
+                    Voltar
+                </button>
+                <button class="delete-btn" id="notes-delete-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z" />
+                    </svg>
+                </button>
+            </div>
+            <input type="text" id="notes-title-input" class="edit-title-input" placeholder="Título da Anotação">
+            <textarea id="notes-textarea" class="notes-textarea" placeholder="Comece a escrever aqui..."></textarea>
+        </div>
+
+        <button class="add-btn" id="add-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+            </svg>
+        </button>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
